@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>你的星盘报告</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="result.css" />
+  </head>
+  <body class="result-body">
+    <div class="result-shell">
+      <header class="result-hero">
+        <div>
+          <p class="eyebrow">命盘报告</p>
+          <h1 id="result-title">正在生成你的专属解析…</h1>
+          <p class="result-summary">
+            基于你的出生信息，以下为你呈现一份更完整的星盘分析，包含人生核心、事业、财运、婚恋与健康层面的洞察。
+          </p>
+        </div>
+        <a class="back-link" href="index.html">重新填写</a>
+      </header>
+
+      <main class="result-grid">
+        <section class="panel result-panel">
+          <div class="result-header">
+            <div>
+              <p class="eyebrow">核心印象</p>
+              <h3 id="result-subtitle">等待生成...</h3>
+            </div>
+            <span id="badge" class="badge">星座气质</span>
+          </div>
+
+          <p id="hero-tip" class="hero-tip"></p>
+
+          <div class="summary-card">
+            <div>
+              <p class="label">主星座</p>
+              <h4 id="sun-sign">—</h4>
+            </div>
+            <div>
+              <p class="label">主元素</p>
+              <h4 id="element">—</h4>
+            </div>
+            <div>
+              <p class="label">年度关键词</p>
+              <h4 id="keyword">—</h4>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <svg id="chart" viewBox="0 0 320 320" role="img" aria-label="星盘示意图">
+              <circle cx="160" cy="160" r="120" class="chart-base"></circle>
+              <circle cx="160" cy="160" r="90" class="chart-inner"></circle>
+              <g id="chart-sectors"></g>
+              <g id="chart-planets"></g>
+            </svg>
+          </div>
+        </section>
+
+        <section class="panel analysis-panel">
+          <div class="analysis-grid">
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>人生核心</h4>
+                <span class="tag">Core</span>
+              </div>
+              <p id="core-analysis">等待生成...</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>事业发展</h4>
+                <span class="tag">Career</span>
+              </div>
+              <p id="career-analysis">等待生成...</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>财运趋势</h4>
+                <span class="tag">Wealth</span>
+              </div>
+              <p id="wealth-analysis">等待生成...</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>婚恋关系</h4>
+                <span class="tag">Love</span>
+              </div>
+              <p id="marriage-analysis">等待生成...</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-card wide">
+                <div class="analysis-title">
+                  <h4>健康提醒</h4>
+                  <span class="tag">Health</span>
+                </div>
+                <p id="health-analysis">等待生成...</p>
+              </div>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>综合建议</h4>
+                <span class="tag">Advice</span>
+              </div>
+              <p id="overall-advice">等待生成...</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js?v=2"></script>
+  </body>
+</html>

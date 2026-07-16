@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>星盘占卜小程序</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">星象 · 生命 · 方向</p>
+          <h1>星盘占卜小程序</h1>
+          <p class="hero-copy">
+            输入你的出生信息，快速生成一份带有星座气质、人生关键词和星盘视觉的个性化解读。
+          </p>
+        </div>
+        <div class="hero-card">
+          <h2>今日建议</h2>
+          <p id="hero-tip">把注意力放在情绪与关系上，善于倾听和表达，能获得更稳定的连接。</p>
+        </div>
+      </header>
+
+      <main class="content-grid">
+        <section class="panel form-panel">
+          <h3>填写你的出生信息</h3>
+          <form id="reading-form">
+            <label>
+              姓名
+              <input type="text" id="name" placeholder="例如：阿夏" required />
+            </label>
+            <label>
+              出生日期
+              <input type="date" id="birthDate" required />
+            </label>
+            <label>
+              出生时间
+              <input type="time" id="birthTime" required />
+            </label>
+            <label>
+              出生地
+              <input type="text" id="birthPlace" placeholder="例如：上海" required />
+            </label>
+            <button type="submit">生成完整星盘</button>
+          </form>
+        </section>
+
+        <section class="panel result-panel">
+          <div class="result-header">
+            <div>
+              <p class="eyebrow">你的星盘解读</p>
+              <h3 id="result-title">等待生成...</h3>
+            </div>
+            <span id="badge" class="badge">星座气质</span>
+          </div>
+
+          <div class="summary-card">
+            <div>
+              <p class="label">主星座</p>
+              <h4 id="sun-sign">—</h4>
+            </div>
+            <div>
+              <p class="label">主元素</p>
+              <h4 id="element">—</h4>
+            </div>
+            <div>
+              <p class="label">年度关键词</p>
+              <h4 id="keyword">—</h4>
+            </div>
+          </div>
+
+          <div class="chart-card">
+            <svg id="chart" viewBox="0 0 320 320" role="img" aria-label="星盘示意图">
+              <circle cx="160" cy="160" r="120" class="chart-base"></circle>
+              <circle cx="160" cy="160" r="90" class="chart-inner"></circle>
+              <g id="chart-sectors"></g>
+              <g id="chart-planets"></g>
+            </svg>
+          </div>
+
+          <div class="analysis-grid">
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>人生核心</h4>
+                <span class="tag">Core</span>
+              </div>
+              <p id="core-analysis">完成填写后，将呈现你的核心性格和成长方向。</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>事业发展</h4>
+                <span class="tag">Career</span>
+              </div>
+              <p id="career-analysis">事业上更适合通过稳定积累、长期布局和高质量执行来获得成长。</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>财运趋势</h4>
+                <span class="tag">Wealth</span>
+              </div>
+              <p id="wealth-analysis">适合以稳健方式管理收入与支出，避免冲动消费和短线投机。</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>婚恋关系</h4>
+                <span class="tag">Love</span>
+              </div>
+              <p id="marriage-analysis">感情需要真诚沟通与边界意识，亲密关系中更看重可靠与陪伴。</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>健康提醒</h4>
+                <span class="tag">Health</span>
+              </div>
+              <p id="health-analysis">身体上要注意作息节奏、情绪压力与饮食规律，保持规律才最关键。</p>
+            </article>
+            <article class="analysis-card">
+              <div class="analysis-title">
+                <h4>综合建议</h4>
+                <span class="tag">Advice</span>
+              </div>
+              <p id="overall-advice">把重点放在长期规划、情绪管理与清晰表达上，运势会更顺。</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js?v=1"></script>
+  </body>
+</html>
